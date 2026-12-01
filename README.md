@@ -1,0 +1,2 @@
+# lab-maya
+repositori pertama
